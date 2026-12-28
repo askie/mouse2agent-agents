@@ -1,0 +1,8 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mouse2agent/mouse2agent",
+  "title": "Mouse2Agent",
+  "description": "See the screen, click, type and move files on your paired Mac, Windows and Linux computers.",
+  "version": "0.4.3",
+  "websiteUrl": "https://mouse2agent.com/guides/agent-mcp/"
+}

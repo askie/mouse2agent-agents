@@ -1,0 +1,22 @@
+{
+  "name": "mouse2agent",
+  "version": "0.4.3",
+  "description": "Let your AI agent see, click, type and move files on your paired Mac, Windows and Linux computers.",
+  "homepage": "https://mouse2agent.com/",
+  "author": {
+    "name": "Mouse2Agent",
+    "email": "agents@mouse2agent.com"
+  },
+  "license": "MIT",
+  "displayName": "Mouse2Agent",
+  "repository": "https://github.com/askie/mouse2agent-agents",
+  "logo": "./icon.png",
+  "keywords": [
+    "computer-use",
+    "desktop-automation",
+    "kvm",
+    "multi-computer"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.cursor-plugin/mcp.json"
+}

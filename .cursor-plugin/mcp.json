@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "mouse2agent": {
+      "command": "node",
+      "args": [
+        "./scripts/launch.mjs"
+      ]
+    }
+  }
+}

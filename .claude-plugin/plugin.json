@@ -1,0 +1,19 @@
+{
+  "name": "mouse2agent",
+  "version": "0.4.3",
+  "description": "Let your AI agent see, click, type and move files on your paired Mac, Windows and Linux computers.",
+  "homepage": "https://mouse2agent.com/",
+  "author": {
+    "name": "Mouse2Agent",
+    "email": "agents@mouse2agent.com"
+  },
+  "license": "MIT",
+  "mcpServers": {
+    "mouse2agent": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/scripts/launch.mjs"
+      ]
+    }
+  }
+}

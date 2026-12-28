@@ -1,0 +1,18 @@
+{
+  "name": "mouse2agent-agents",
+  "owner": {
+    "name": "Mouse2Agent",
+    "email": "agents@mouse2agent.com"
+  },
+  "metadata": {
+    "description": "Mouse2Agent tools for AI agents"
+  },
+  "plugins": [
+    {
+      "name": "mouse2agent",
+      "source": "./",
+      "description": "Let your AI agent see, click, type and move files on your paired Mac, Windows and Linux computers.",
+      "version": "0.4.3"
+    }
+  ]
+}
