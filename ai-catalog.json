@@ -1,0 +1,23 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:mouse2agent.com:mcp:mouse2agent",
+      "type": "application/mcp-server+json",
+      "displayName": "Mouse2Agent",
+      "description": "Local MCP server in the free, closed-source Mouse2Agent desktop app. AI control is off by default and enabled per computer. Linux input requires X11. GNOME Wayland is view-only. Mac and Windows control includes lock screens and administrator prompts.",
+      "data": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.mouse2agent/mouse2agent",
+        "title": "Mouse2Agent",
+        "description": "See the screen, click, type and move files on your paired Mac, Windows and Linux computers.",
+        "version": "0.4.3",
+        "websiteUrl": "https://mouse2agent.com/guides/agent-mcp/",
+        "repository": {
+          "source": "github",
+          "url": "https://github.com/askie/mouse2agent-agents"
+        }
+      }
+    }
+  ]
+}
