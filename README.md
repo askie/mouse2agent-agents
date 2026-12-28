@@ -1,5 +1,7 @@
 # Mouse2Agent · Let your AI agent work on all your computers
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-askie-mouse2agent-agents-3bd1f082/badge.svg)](https://www.tensorblock.co/mcp/servers/github-askie-mouse2agent-agents-3bd1f082)
+
 **“Send the report from my Mac to the PC, open it there and tell me if the layout is broken.”**
 
 [Mouse2Agent](https://mouse2agent.com/) is a free app that joins your Mac, Windows and Linux computers. You use one mouse and keyboard for all of them. Through its built-in MCP server, an AI agent can use them too: see a screen, click, type, use the clipboard and move files between computers. You can keep working on one computer while the agent works on another.
