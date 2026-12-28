@@ -21,6 +21,8 @@ This repository holds the agent skill, plugin settings and MCP details. The app 
 
 The plugins start the server through `scripts/launch.mjs`, which finds the installed app and needs Node.js 18 or later. Without Node.js, use the settings from the app.
 
+[Mouse2Agent setup guide](https://mouse2agent.com/guides/agent-mcp/) · [Browse other agent tools on ToolIndex](https://toolindex.org/)
+
 ## What you can ask for
 
 - **Check something on another system.** “Open our site in Edge on the PC and send me a screenshot of the checkout page.”
